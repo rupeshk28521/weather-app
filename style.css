@@ -1,0 +1,107 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #2193b0, #6dd5ed);
+  padding: 30px 15px;
+  color: white;
+}
+
+.container {
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 30px;
+  background: #ffffff20;
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+.search {
+  display: flex;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+}
+
+button {
+  padding: 14px 20px;
+  background: #075985;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.icon {
+  font-size: 65px;
+  margin: 15px;
+}
+
+.details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.details div,
+.forecast-card {
+  background: #ffffff25;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.forecast-title {
+  margin: 25px 0 15px;
+}
+
+.forecast {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.forecast-card {
+  padding: 12px 5px;
+}
+
+.forecast-card .icon {
+  font-size: 25px;
+  margin: 8px 0;
+}
+
+#message {
+  margin: 10px;
+}
+
+@media(max-width: 550px) {
+  .forecast {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .container {
+    padding: 20px 12px;
+  }
+
+  .search {
+    flex-direction: column;
+  }
+}
